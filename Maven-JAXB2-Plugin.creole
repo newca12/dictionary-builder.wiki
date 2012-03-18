@@ -4,12 +4,11 @@ This Maven 2 plugin wraps the JAXB 2.x XJC compiler and provides the capability 
 
 The generated sources of the project have been generated like this :
 
-1. uncomment generate goal in pom.xml
-2. mvn jaxb2:generate
-3. add a listener for page in MediaWikiType.java
+# uncomment generate goal in pom.xml
+# mvn jaxb2:generate
+# add a listener for page in MediaWikiType.java
 
-<pre>
-<code>
+{{{
          /**
          * Install a listener for page on this object. If l is null, the listener
          * is removed again.
@@ -29,5 +28,4 @@ The generated sources of the project have been generated like this :
         public static interface Listener {
             void handlePage(MediaWikiType mediaWikiType, PageType page);
         }
-</code>
-</pre>
+}}}
