@@ -1,14 +1,13 @@
 This Maven 2 plugin wraps the JAXB 2.x XJC compiler and provides the capability to generate Java sources from XML Schemas.
 
-[[http://confluence.highsource.org/display/MJIIP/Maven+JAXB2+Plugin]]
+<http://confluence.highsource.org/display/MJIIP/Maven+JAXB2+Plugin>
 
 The generated sources of the project have been generated like this :
 
-# uncomment generate goal in pom.xml
-# mvn jaxb2:generate
-# add a listener for page in MediaWikiType.java
+1. uncomment generate goal in pom.xml
+1. mvn jaxb2:generate
+1. add a listener for page in MediaWikiType.java
 
-{{{
          /**
          * Install a listener for page on this object. If l is null, the listener
          * is removed again.
@@ -28,4 +27,3 @@ The generated sources of the project have been generated like this :
         public static interface Listener {
             void handlePage(MediaWikiType mediaWikiType, PageType page);
         }
-}}}
